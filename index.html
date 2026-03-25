@@ -1,0 +1,367 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Flatline Plumbing | 24/7 Emergency Plumber</title>
+    <meta name="description" content="Flatline Plumbing delivers elite 24/7 emergency plumbing, pipe repair, drain cleaning, and full installations. Trusted, licensed, and always on call.">
+    <meta name="keywords" content="emergency plumber near me, 24/7 plumber, pipe repair, drain cleaning, licensed plumber, sewer service">
+
+    <!-- Google Fonts: Cormorant Garamond (display) + Inter (body) -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:wght@300;400;600;700&family=Inter:wght@300;400;500;600&display=swap" rel="stylesheet">
+
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <!-- Subtle ambient blobs -->
+    <div class="ambient-blob blob-a"></div>
+    <div class="ambient-blob blob-b"></div>
+
+    <!-- ═══ NAVBAR ═══ -->
+    <nav class="navbar" id="navbar">
+        <a href="#" class="logo" aria-label="Flatline Plumbing home">
+            <svg class="logo-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" aria-hidden="true">
+                <path d="M3 12h2l2-7 4 14 3-9 2 5 1-3h4" stroke-linecap="round" stroke-linejoin="round"/>
+            </svg>
+            <span class="logo-text">FLATLINE <em>PLUMBING</em></span>
+        </a>
+        <ul class="nav-links" id="nav-links">
+            <li><a href="#services">Services</a></li>
+            <li><a href="#work">Our Work</a></li>
+            <li><a href="#testimonials">Reviews</a></li>
+            <li><a href="#contact">Contact</a></li>
+        </ul>
+        <a href="tel:5550199" class="nav-cta">
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true">
+                <path d="M22 16.92v3a2 2 0 01-2.18 2 19.79 19.79 0 01-8.63-3.07A19.5 19.5 0 014.33 12a19.79 19.79 0 01-3.07-8.67A2 2 0 013.25 1h3a2 2 0 012 1.72c.127.96.361 1.903.7 2.81a2 2 0 01-.45 2.11L7.09 8.91a16 16 0 006 6l1.27-1.27a2 2 0 012.11-.45c.907.339 1.85.573 2.81.7A2 2 0 0122 16.92z"/>
+            </svg>
+            (555) 0199-PIPE
+        </a>
+        <button class="mobile-menu-btn" id="mobile-menu-btn" aria-label="Toggle navigation">
+            <span></span><span></span><span></span>
+        </button>
+    </nav>
+
+    <!-- ═══ HERO ═══ -->
+    <header class="hero">
+        <div class="hero-badge">Licensed &amp; Insured · Est. 2008</div>
+        <h1 class="hero-title">
+            Precision Plumbing.<br>
+            <span class="accent-word">Resurrected.</span>
+        </h1>
+        <p class="hero-subtitle">
+            When your plumbing flatlines, we respond — day or night, within the hour. Elite craftsmanship backed by 15 years of trust.
+        </p>
+        <div class="hero-actions">
+            <a href="#emergency" class="btn btn-primary" id="hero-emergency-btn">
+                Request Emergency Service
+                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true">
+                    <path d="M5 12h14M12 5l7 7-7 7" stroke-linecap="round" stroke-linejoin="round"/>
+                </svg>
+            </a>
+            <a href="#services" class="btn btn-ghost">Explore Services</a>
+        </div>
+
+        <!-- Animated EKG Line -->
+        <div class="ekg-container" aria-hidden="true">
+            <svg class="ekg-line" viewBox="0 0 1000 200" preserveAspectRatio="none">
+                <path class="ekg-path" d="M 0,100 L 1000,100" />
+            </svg>
+        </div>
+    </header>
+
+    <!-- ═══ STATS BAR ═══ -->
+    <section class="stats-bar" aria-label="Company statistics">
+        <div class="stat">
+            <span class="stat-number" data-target="15">0</span><span class="stat-unit">+</span>
+            <span class="stat-label">Years in Service</span>
+        </div>
+        <div class="stat-divider" aria-hidden="true"></div>
+        <div class="stat">
+            <span class="stat-number" data-target="4800">0</span><span class="stat-unit">+</span>
+            <span class="stat-label">Jobs Completed</span>
+        </div>
+        <div class="stat-divider" aria-hidden="true"></div>
+        <div class="stat">
+            <span class="stat-number" data-target="98">0</span><span class="stat-unit">%</span>
+            <span class="stat-label">Client Satisfaction</span>
+        </div>
+        <div class="stat-divider" aria-hidden="true"></div>
+        <div class="stat">
+            <span class="stat-number" data-target="24">0</span><span class="stat-unit">/7</span>
+            <span class="stat-label">Emergency Response</span>
+        </div>
+    </section>
+
+    <!-- ═══ EMERGENCY ═══ -->
+    <section id="emergency" class="emergency-section">
+        <div class="emergency-inner">
+            <div class="emergency-pulse" aria-hidden="true"></div>
+            <div class="emergency-text">
+                <h2>Emergency Response</h2>
+                <p>Burst pipe? Flooding? Sewer backup? Our rapid-response team dispatches within minutes — every hour, every day of the year.</p>
+            </div>
+            <a href="tel:5550199" class="btn btn-emergency" id="emergency-call-btn">
+                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true">
+                    <path d="M22 16.92v3a2 2 0 01-2.18 2 19.79 19.79 0 01-8.63-3.07A19.5 19.5 0 014.33 12a19.79 19.79 0 01-3.07-8.67A2 2 0 013.25 1h3a2 2 0 012 1.72c.127.96.361 1.903.7 2.81a2 2 0 01-.45 2.11L7.09 8.91a16 16 0 006 6l1.27-1.27a2 2 0 012.11-.45c.907.339 1.85.573 2.81.7A2 2 0 0122 16.92z"/>
+                </svg>
+                Call Now · (555) 0199-PIPE
+            </a>
+        </div>
+    </section>
+
+    <!-- ═══ SERVICES ═══ -->
+    <section id="services" class="services-section">
+        <div class="section-header">
+            <span class="section-eyebrow">What We Do</span>
+            <h2 class="section-title">Our <em>Services</em></h2>
+            <p class="section-desc">Comprehensive plumbing solutions delivered with precision, professionalism, and lasting results.</p>
+        </div>
+        <div class="services-grid">
+            <div class="service-card" id="service-emergency">
+                <div class="service-icon-wrap" aria-hidden="true">
+                    <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5">
+                        <path d="M12 2L2 7l10 5 10-5-10-5zM2 17l10 5 10-5M2 12l10 5 10-5" stroke-linecap="round" stroke-linejoin="round"/>
+                    </svg>
+                </div>
+                <h3>Emergency Plumbing</h3>
+                <p>Immediate dispatch for critical plumbing failures — pipe bursts, flooding, gas leaks, or complete system shutdowns.</p>
+            </div>
+            <div class="service-card" id="service-repair">
+                <div class="service-icon-wrap" aria-hidden="true">
+                    <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5">
+                        <path d="M14.7 6.3a1 1 0 000 1.4l1.6 1.6a1 1 0 001.4 0l3.77-3.77a6 6 0 01-7.94 7.94l-6.91 6.91a2.12 2.12 0 01-3-3l6.91-6.91a6 6 0 017.94-7.94l-3.76 3.76z" stroke-linecap="round" stroke-linejoin="round"/>
+                    </svg>
+                </div>
+                <h3>Pipe Repair &amp; Replacement</h3>
+                <p>From pinhole leaks to full repiping — we diagnose fast and fix with precision that stands the test of time.</p>
+            </div>
+            <div class="service-card" id="service-drain">
+                <div class="service-icon-wrap" aria-hidden="true">
+                    <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5">
+                        <circle cx="12" cy="12" r="10"/>
+                        <path d="M12 8v4l3 3" stroke-linecap="round" stroke-linejoin="round"/>
+                    </svg>
+                </div>
+                <h3>Drain Cleaning</h3>
+                <p>Hydro-jetting and camera inspection to clear every blockage and restore full, unrestricted flow.</p>
+            </div>
+            <div class="service-card" id="service-install">
+                <div class="service-icon-wrap" aria-hidden="true">
+                    <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5">
+                        <rect x="2" y="3" width="20" height="14" rx="2"/>
+                        <path d="M8 21h8M12 17v4" stroke-linecap="round"/>
+                    </svg>
+                </div>
+                <h3>Fixtures &amp; Installations</h3>
+                <p>Expert installation of water heaters, toilets, faucets, and appliances — done right the first time.</p>
+            </div>
+            <div class="service-card" id="service-leak">
+                <div class="service-icon-wrap" aria-hidden="true">
+                    <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5">
+                        <path d="M12 2.69l5.66 5.66a8 8 0 11-11.31 0z" stroke-linecap="round" stroke-linejoin="round"/>
+                    </svg>
+                </div>
+                <h3>Leak Detection</h3>
+                <p>Non-invasive electronic leak detection that pinpoints hidden leaks before they cause structural damage.</p>
+            </div>
+            <div class="service-card" id="service-sewer">
+                <div class="service-icon-wrap" aria-hidden="true">
+                    <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5">
+                        <path d="M3 12h18M3 6h18M3 18h18" stroke-linecap="round"/>
+                    </svg>
+                </div>
+                <h3>Sewer &amp; Main Line</h3>
+                <p>Full sewer line inspection, cleaning, repair, and replacement for residential and commercial properties.</p>
+            </div>
+        </div>
+    </section>
+
+    <!-- ═══ BEFORE / AFTER ═══ -->
+    <section id="work" class="work-section">
+        <div class="section-header">
+            <span class="section-eyebrow">Proof of Excellence</span>
+            <h2 class="section-title">Our <em>Work</em></h2>
+            <p class="section-desc">The craftsmanship speaks for itself. Drag to reveal the transformation.</p>
+        </div>
+        <div class="slider-container">
+            <div class="before-after-slider" id="ba-slider" aria-label="Before and after pipe restoration comparison">
+                <div class="image-after image-layer">
+                    <img src="file:///C:/Users/Dell/.gemini/antigravity/brain/5164f020-1e7c-4f0e-a966-719514de0db5/after_pipes_1774365290569.png" id="slider-after-img" alt="Restored, clean copper pipes after professional plumbing repair">
+                    <span class="label label-after">After</span>
+                </div>
+                <div class="image-before image-layer">
+                    <img src="file:///C:/Users/Dell/.gemini/antigravity/brain/5164f020-1e7c-4f0e-a966-719514de0db5/before_pipes_1774365226916.png" id="slider-before-img" alt="Corroded and clogged pipes before repair">
+                    <span class="label label-before">Before</span>
+                </div>
+                <div class="slider-handle" aria-hidden="true">
+                    <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                        <path d="M21 12H3M9 6l-6 6 6 6M15 6l6 6-6 6" stroke-linecap="round" stroke-linejoin="round"/>
+                    </svg>
+                </div>
+            </div>
+            <p class="slider-caption">Drag the handle to compare before &amp; after.</p>
+        </div>
+    </section>
+
+    <!-- ═══ REELS ═══ -->
+    <section id="reels" class="reels-section">
+        <div class="section-header">
+            <span class="section-eyebrow">Behind the Scenes</span>
+            <h2 class="section-title">From the <em>Field</em></h2>
+            <p class="section-desc">Follow <a href="#" class="accent-link">@flatlineplumbing</a> — raw, real, and unfiltered job footage.</p>
+        </div>
+        <div class="reels-grid">
+            <div class="reel-card" id="reel-1" tabindex="0" role="button" aria-label="Play: Massive Root Intrusion video">
+                <div class="reel-play-icon" aria-hidden="true">
+                    <svg viewBox="0 0 24 24" fill="currentColor"><path d="M8 5v14l11-7z"/></svg>
+                </div>
+                <div class="reel-overlay">Massive Root Intrusion</div>
+            </div>
+            <div class="reel-card" id="reel-2" tabindex="0" role="button" aria-label="Play: Burst Pipe Rescue video">
+                <div class="reel-play-icon" aria-hidden="true">
+                    <svg viewBox="0 0 24 24" fill="currentColor"><path d="M8 5v14l11-7z"/></svg>
+                </div>
+                <div class="reel-overlay">Burst Pipe Rescue</div>
+            </div>
+            <div class="reel-card" id="reel-3" tabindex="0" role="button" aria-label="Play: Midnight Emergency Call video">
+                <div class="reel-play-icon" aria-hidden="true">
+                    <svg viewBox="0 0 24 24" fill="currentColor"><path d="M8 5v14l11-7z"/></svg>
+                </div>
+                <div class="reel-overlay">Midnight Emergency Call</div>
+            </div>
+        </div>
+    </section>
+
+    <!-- ═══ TESTIMONIALS ═══ -->
+    <section id="testimonials" class="testimonials-section">
+        <div class="section-header">
+            <span class="section-eyebrow">Client Stories</span>
+            <h2 class="section-title">What People <em>Say</em></h2>
+        </div>
+        <div class="testimonials-grid">
+            <article class="testimonial-card">
+                <div class="quote-mark" aria-hidden="true">"</div>
+                <p>"My basement was flooding at 2 AM. Flatline arrived in under 20 minutes and saved my home. Absolutely extraordinary service."</p>
+                <footer class="testimonial-footer">
+                    <div class="stars" aria-label="5 out of 5 stars">★★★★★</div>
+                    <span class="author">— Mike R., Homeowner</span>
+                </footer>
+            </article>
+            <article class="testimonial-card">
+                <div class="quote-mark" aria-hidden="true">"</div>
+                <p>"Other plumbers quoted a week. Flatline had my water fully restored the same day. Skilled, respectful, and worth every penny."</p>
+                <footer class="testimonial-footer">
+                    <div class="stars" aria-label="5 out of 5 stars">★★★★★</div>
+                    <span class="author">— Sarah T., Property Manager</span>
+                </footer>
+            </article>
+            <article class="testimonial-card">
+                <div class="quote-mark" aria-hidden="true">"</div>
+                <p>"The only plumber I will ever call. Professional, efficient, and their work is immaculate. Flatline is in a league of their own."</p>
+                <footer class="testimonial-footer">
+                    <div class="stars" aria-label="5 out of 5 stars">★★★★★</div>
+                    <span class="author">— John D., Business Owner</span>
+                </footer>
+            </article>
+        </div>
+    </section>
+
+    <!-- ═══ CONTACT ═══ -->
+    <section id="contact" class="contact-section">
+        <div class="contact-container">
+            <div class="contact-info">
+                <span class="section-eyebrow">Get in Touch</span>
+                <h2>Don't Wait Until It's <em>Too Late</em></h2>
+                <p class="contact-intro">Whether it's a scheduled service or a full-blown emergency, we're ready. Reach out and our team will respond within minutes.</p>
+                <div class="info-list">
+                    <div class="info-item">
+                        <div class="info-icon" aria-hidden="true">
+                            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5">
+                                <path d="M4 4h16c1.1 0 2 .9 2 2v12c0 1.1-.9 2-2 2H4c-1.1 0-2-.9-2-2V6c0-1.1.9-2 2-2z"/>
+                                <polyline points="22,6 12,13 2,6"/>
+                            </svg>
+                        </div>
+                        <a href="mailto:flatlineplumbing@gmail.com">flatlineplumbing@gmail.com</a>
+                    </div>
+                    <div class="info-item">
+                        <div class="info-icon" aria-hidden="true">
+                            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5">
+                                <path d="M21 10c0 7-9 13-9 13s-9-6-9-13a9 9 0 0118 0z"/>
+                                <circle cx="12" cy="10" r="3"/>
+                            </svg>
+                        </div>
+                        <span>Servicing the Greater Metro Area</span>
+                    </div>
+                    <div class="info-item">
+                        <div class="info-icon" aria-hidden="true">
+                            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5">
+                                <circle cx="12" cy="12" r="10"/>
+                                <polyline points="12 6 12 12 16 14"/>
+                            </svg>
+                        </div>
+                        <span>Available 24 / 7 / 365</span>
+                    </div>
+                </div>
+            </div>
+            <form id="contact-form" class="contact-form" novalidate>
+                <h3>Request Service</h3>
+                <div class="form-group">
+                    <label for="name">Full Name</label>
+                    <input type="text" id="name" name="name" placeholder="John Smith" required>
+                </div>
+                <div class="form-group">
+                    <label for="email">Email Address</label>
+                    <input type="email" id="email" name="email" placeholder="you@example.com" required>
+                </div>
+                <div class="form-group">
+                    <label for="phone">Phone Number</label>
+                    <input type="tel" id="phone" name="phone" placeholder="(555) 000-0000" required>
+                </div>
+                <div class="form-group">
+                    <label for="service-type">Service Required</label>
+                    <select id="service-type" name="service-type" required>
+                        <option value="" disabled selected>Select a service…</option>
+                        <option value="emergency">Emergency Response</option>
+                        <option value="repair">Pipe Repair &amp; Replacement</option>
+                        <option value="drain">Drain Cleaning</option>
+                        <option value="install">Fixtures &amp; Installations</option>
+                        <option value="leak">Leak Detection</option>
+                        <option value="sewer">Sewer &amp; Main Line</option>
+                    </select>
+                </div>
+                <div class="form-group">
+                    <label for="message">Message</label>
+                    <textarea id="message" name="message" rows="4" placeholder="Describe your plumbing issue…" required></textarea>
+                </div>
+                <button type="submit" class="btn btn-primary submit-btn" id="contact-submit-btn">Send Request</button>
+                <div id="form-message" class="form-message hidden" role="alert">Your request has been received. We'll be in touch shortly.</div>
+            </form>
+        </div>
+    </section>
+
+    <!-- ═══ FOOTER ═══ -->
+    <footer class="site-footer">
+        <div class="footer-inner">
+            <a href="#" class="footer-logo" aria-label="Flatline Plumbing home">
+                <svg class="logo-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" aria-hidden="true">
+                    <path d="M3 12h2l2-7 4 14 3-9 2 5 1-3h4" stroke-linecap="round" stroke-linejoin="round"/>
+                </svg>
+                FLATLINE <em>PLUMBING</em>
+            </a>
+            <nav class="footer-nav" aria-label="Footer navigation">
+                <a href="#services">Services</a>
+                <a href="#work">Our Work</a>
+                <a href="#contact">Contact</a>
+                <a href="#">Privacy Policy</a>
+            </nav>
+        </div>
+        <p class="copyright">© 2026 Flatline Plumbing. All rights reserved. Licensed &amp; Insured.</p>
+    </footer>
+
+    <script src="main.js"></script>
+</body>
+</html>
